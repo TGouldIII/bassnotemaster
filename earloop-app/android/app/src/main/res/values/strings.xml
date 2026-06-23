@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">EarLoop</string>
+    <string name="title_activity_main">EarLoop</string>
+    <string name="package_name">com.earloop.app</string>
+    <string name="custom_url_scheme">com.earloop.app</string>
+</resources>
